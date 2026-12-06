@@ -18,3 +18,5 @@ jobs:
         with:
           node-version: 22
       - run: node --test test/game-script-examples.test.js
+        env:
+          WARSCRIPTS_REQUIRE_ENGINE: '1'
