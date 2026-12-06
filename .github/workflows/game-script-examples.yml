@@ -1,0 +1,22 @@
+name: Game Script Examples — Engine compiler
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  compile-import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Motherlode94/WarLike-Engine
+          ref: 55174f9d86f8f29ccb0f5876a8bb20ed02739b9c
+          path: .engine-reference
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test test/game-script-examples.test.js
+        env:
+          WARSCRIPTS_REQUIRE_ENGINE: '1'

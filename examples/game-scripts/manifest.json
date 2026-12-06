@@ -1,0 +1,227 @@
+{
+  "schema": "warlike.game-script-examples.v1",
+  "engineCommit": "55174f9d86f8f29ccb0f5876a8bb20ed02739b9c",
+  "language": "warscript",
+  "status": "compile-and-import validation pending; runtime not certified",
+  "scripts": [
+    {
+      "path": "Slime-Quest/Player/Mouvement.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Player/Jump.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Player/Orientation.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Camera/CameraFollow.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Platforms/MovingPlatform.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Player/PlayerAnimation.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Enemies/SlimeAI.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Enemies/FlyingEnemy.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Items/Coin.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Player/Health.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Player/Respawn.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Slime-Quest/Levels/LevelExit.wls",
+      "requires": [
+        "Voir le guide Slime Quest"
+      ],
+      "origin": "Engine existing example"
+    },
+    {
+      "path": "Common/Camera/FollowTarget.wls",
+      "requires": [
+        "GameObject target",
+        "Camera"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Common/Interaction/InteractionSignal.wls",
+      "requires": [
+        "Event subscriber"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Common/State/HealthEvents.wls",
+      "requires": [
+        "Event sender"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Common/Scene/ScenePortal.wls",
+      "requires": [
+        "Collider2D trigger",
+        "Player tag"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Iron-Defiance/Units/MoveToTarget.wls",
+      "requires": [
+        "Target GameObject",
+        "Non-physics prototype movement"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Iron-Defiance/Orders/OrderListener.wls",
+      "requires": [
+        "Targeted event source",
+        "Movement adapter"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Iron-Defiance/Economy/ResourceAccount.wls",
+      "requires": [
+        "Resource event producer"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Iron-Defiance/Economy/ResourceProducer.wls",
+      "requires": [
+        "One ResourceAccount subscriber"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Racing/Race/RaceClock.wls",
+      "requires": [
+        "Race start and finish events"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Racing/Race/RaceStart.wls",
+      "requires": [
+        "RaceClock"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Racing/Checkpoints/Checkpoint2D.wls",
+      "requires": [
+        "Collider2D trigger",
+        "Player tag"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Racing/Checkpoints/CheckpointSequence.wls",
+      "requires": [
+        "Checkpoint events",
+        "Single racer prototype"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Horror/Interaction/DoorSwitch.wls",
+      "requires": [
+        "Door GameObject",
+        "door.toggle event"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Horror/Inventory/Battery.wls",
+      "requires": [
+        "light.toggle event",
+        "Light adapter"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Horror/Environment/LightSwitch.wls",
+      "requires": [
+        "Light component"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Horror/AI/Patrol.wls",
+      "requires": [
+        "Non-physics prototype movement"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Horror/Inventory/KeyPickup2D.wls",
+      "requires": [
+        "Collider2D trigger",
+        "Player tag"
+      ],
+      "origin": "new example"
+    },
+    {
+      "path": "Horror/Inventory/KeyState.wls",
+      "requires": [
+        "KeyPickup2D"
+      ],
+      "origin": "new example"
+    }
+  ]
+}
