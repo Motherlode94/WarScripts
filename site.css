@@ -9,3 +9,6 @@
 #page-content>section.hero{padding:42px 0}
 #page-content h2{margin-top:0}
 @media(max-width:740px){.workspace{min-height:0}.sidebar{max-height:none}}
+
+/* WC.WEB.01: responsive code comparison, scoped to converter. */
+.wc-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.wc-grid textarea{height:340px;min-height:220px;white-space:pre;overflow:auto;tab-size:4}.wc-diagnostics{color:#ffb5ad}.wc-diagnostics:empty{display:none}#converter .tools label{margin:0}#converter .panel+.panel{min-width:0}#converter .status{min-height:1.6em}@media(max-width:850px){.wc-grid{grid-template-columns:1fr}.wc-grid textarea{height:260px}}
